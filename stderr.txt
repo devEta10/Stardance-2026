@@ -1,0 +1,3 @@
+error: pathspec 'comprehensive' did not match any file(s) known to git
+error: pathspec 'README' did not match any file(s) known to git
+error: pathspec 'introduction' did not match any file(s) known to git
