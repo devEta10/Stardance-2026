@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "footprints") (type "KiCad") (uri "C:/Users/DELL/Downloads/kicad_care_package_master/footprints.pretty") (options "") (descr ""))
+)
